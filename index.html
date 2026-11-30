@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Cricket Team</title>
+  <style>
+        body {
+            background-color: lightblue;
+        }
+.batting {
+    background-color: orange;
+}
+.bowing{
+   background-color: lightgreen;
+	}
+#team-name{
+  font-weight: bold;
+  text-align: center;
+	}
+.player{
+   font-weight: bold;
+	}
+.batting > .player {
+      text-decoration: underline;
+    }
+
+    h2 + .player {
+      background-color: white;
+    }
+
+    h2 ~ .player {
+      font-style: italic;
+    }
+
+    .award {
+      color: goldenrod;
+    }
+
+    #team-name,
+    .award {
+      text-decoration: underline;
+    }
+
+    .captain-box .player {
+      background-color: purple;
+    }
+
+    .team .player {
+      font-family: Arial;
+    } 
+    </style>
+</head>
+
+<body>
+
+  <h1 id="team-name">Indian Cricket Team</h1>
+
+  <div class="team batting">
+    <h2>Batting Line-up</h2>
+    <p class="player">Rohit Sharma</p>
+    <p class="player">Virat Kohli</p>
+    <div class="captain-box">
+      <p class="player">Rohit Sharma (Captain)</p>
+    </div>
+    <p class="player">Shubman Gill</p>
+    <span class="award">Player of the Match</span>
+  </div>
+
+  <div class="team bowling">
+    <h2>Bowling Line-up</h2>
+    <p class="player">Jasprit Bumrah</p>
+    <p class="player">Mohammed Shami</p>
+    <span class="award">Best Bowler</span>
+</div>
+
+</body>
+</html>
